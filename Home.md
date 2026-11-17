@@ -1,7 +1,7 @@
 <h1 align="center">GMMinimap Config Documentation</h1>
 
 
-```gml
+```js
 //If game uses zwrite_enable set to true.
 #macro GMMM_3D_game						false
 //--------------------------------------------------//
