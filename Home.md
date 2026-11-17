@@ -1,10 +1,7 @@
-<h1 align="center">GMMinimap Config Documentation<h1>
+<h1 align="center">GMMinimap Config Documentation</h1>
 
-### 
+
 ```gml
-//**			GMMinimap config				  **//
-//--------------------------------------------------//
-
 //If game uses zwrite_enable set to true.
 #macro GMMM_3D_game						false
 //--------------------------------------------------//
@@ -20,7 +17,7 @@
 //--------------------------------------------------//
 
 //Set frame sprite.
-#macro GMMM_frame_set_sprite			undefined
+#macro GMMM_frame_set_sprite			GMMM_map_circular ? sprFrame_circular : sprFrame
 //--------------------------------------------------//
 
 //Set true if using a background.
