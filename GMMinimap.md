@@ -1,4 +1,4 @@
-<h1 align="center">GMMinimap Config Documentation</h1>
+<h1 align="center">Config Documentation</h1>
 
 
 ```js
