@@ -17,7 +17,7 @@
 //--------------------------------------------------//
 
 //Set frame sprite.
-#macro GMMM_frame_set_sprite			GMMM_map_circular ? sprFrame_circular : sprFrame
+#macro GMMM_frame_set_sprite			undefined
 //--------------------------------------------------//
 
 //Set true if using a background.
