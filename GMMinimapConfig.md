@@ -35,6 +35,6 @@
 //--------------------------------------------------//
 
 //Set true to draw tilesets.
-#macro GMMM_tilesets_draw				true
+#macro GMMM_tilesets_draw				false
 //--------------------------------------------------//
 ```
